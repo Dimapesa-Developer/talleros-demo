@@ -1,0 +1,1 @@
+import{i as p}from"./core-C_9pz6SR.js";var a;(function(i){i.Nsis="nsis",i.Msi="msi",i.Deb="deb",i.Rpm="rpm",i.AppImage="appimage",i.Pacman="pacman",i.App="app"})(a||(a={}));async function m(){return p("plugin:app|version")}export{a as BundleType,m as getVersion};
